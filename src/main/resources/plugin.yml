@@ -1,0 +1,17 @@
+name: QuickAlias
+version: 1.0.0
+main: dev.qwertydev.quickalias.QuickAlias
+author: Qwertydev
+api-version: 1.13
+description: Execute commands under multiple aliases with Turkish character support
+
+commands:
+  alias:
+    description: Manage command aliases
+    usage: /alias <add|remove|list|reload>
+    permission: quickalias.admin
+
+permissions:
+  quickalias.admin:
+    description: Allows managing aliases
+    default: op
