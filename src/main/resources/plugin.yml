@@ -1,5 +1,5 @@
 name: QuickAlias
-version: 1.0.0
+version: 1.0.1
 main: dev.qwerty.quickalias.QuickAlias
 author: Qwertydev
 api-version: 1.13
