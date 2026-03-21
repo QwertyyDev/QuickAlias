@@ -1,4 +1,4 @@
-package com.qwertydev.quickalias;
+package dev.qwerty.quickalias;
 
 import java.util.HashMap;
 import java.util.Map;

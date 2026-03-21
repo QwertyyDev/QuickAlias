@@ -1,4 +1,4 @@
-package com.qwertydev.quickalias;
+package dev.qwerty.quickalias;
 
 import org.bukkit.ChatColor;
 import org.bukkit.command.Command;

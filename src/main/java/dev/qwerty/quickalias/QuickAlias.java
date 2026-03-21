@@ -1,4 +1,4 @@
-package com.qwertydev.quickalias;
+package dev.qwerty.quickalias;
 
 import lombok.Getter;
 import org.bukkit.plugin.java.JavaPlugin;

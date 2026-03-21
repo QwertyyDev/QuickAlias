@@ -1,4 +1,4 @@
-package com.qwertydev.quickalias;
+package dev.qwerty.quickalias;
 
 import org.bukkit.Bukkit;
 import org.bukkit.command.Command;
